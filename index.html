@@ -1,0 +1,1365 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jean Carlos Costa Ribeiro | Psicanálise</title>
+
+<meta name="description"
+content="Jean Carlos Costa Ribeiro - Psicanálise e atendimento online.">
+
+<style>
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Georgia,"Times New Roman",serif;
+    background:#f8f6f2;
+    color:#302b27;
+    line-height:1.7;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(255,255,255,.97);
+    border-bottom:1px solid #e6ddd4;
+    box-shadow:0 3px 18px rgba(0,0,0,.05);
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    min-height:90px;
+    padding:14px 25px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.logo-icon{
+    width:62px;
+    height:62px;
+    border:2px solid #8b6d52;
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    position:relative;
+
+    color:#72553d;
+    font-size:30px;
+}
+
+.logo-icon:before{
+    content:"";
+    position:absolute;
+
+    width:39px;
+    height:39px;
+
+    border:1px solid #b99d80;
+    border-radius:50%;
+}
+
+.logo-icon span{
+    position:relative;
+    z-index:2;
+}
+
+.logo-text h2{
+    font-size:21px;
+    letter-spacing:3px;
+    font-weight:normal;
+    color:#49392e;
+}
+
+.logo-text p{
+    font-family:Arial,sans-serif;
+    font-size:9px;
+    letter-spacing:2px;
+    color:#97795d;
+}
+
+/* =========================
+   MENU
+========================= */
+
+nav a{
+    color:#50443b;
+    text-decoration:none;
+
+    margin-left:24px;
+
+    font-family:Arial,sans-serif;
+    font-size:14px;
+    font-weight:bold;
+
+    transition:.2s;
+}
+
+nav a:hover{
+    color:#967456;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:700px;
+
+    display:flex;
+    align-items:center;
+
+    background:
+    radial-gradient(
+        circle at 85% 20%,
+        #eadfd2 0,
+        transparent 30%
+    ),
+
+    linear-gradient(
+        135deg,
+        #faf8f5,
+        #eee4d9
+    );
+}
+
+.hero-content{
+    max-width:1200px;
+    width:100%;
+    margin:auto;
+
+    padding:90px 25px;
+}
+
+.hero-label{
+    color:#98785c;
+
+    font-family:Arial,sans-serif;
+
+    font-size:13px;
+    font-weight:bold;
+
+    letter-spacing:4px;
+
+    margin-bottom:20px;
+}
+
+.hero h1{
+    max-width:800px;
+
+    font-size:clamp(45px,7vw,78px);
+
+    line-height:1.05;
+
+    font-weight:normal;
+
+    color:#3e3128;
+}
+
+.hero h1 span{
+    color:#896a4e;
+}
+
+.hero-text{
+    max-width:650px;
+
+    margin-top:28px;
+
+    font-size:19px;
+
+    color:#665c54;
+}
+
+.hero-name{
+    font-weight:bold;
+    color:#514033;
+}
+
+.buttons{
+    margin-top:35px;
+}
+
+.btn{
+    display:inline-block;
+
+    padding:15px 28px;
+
+    border-radius:5px;
+
+    text-decoration:none;
+
+    font-family:Arial,sans-serif;
+
+    font-weight:bold;
+
+    margin-right:8px;
+
+    transition:.25s;
+}
+
+.btn-primary{
+    background:#73563f;
+    color:white;
+}
+
+.btn-primary:hover{
+    background:#513c2c;
+    transform:translateY(-2px);
+}
+
+.btn-outline{
+    border:1px solid #96775b;
+    color:#73563f;
+}
+
+.btn-outline:hover{
+    background:#e8ddd1;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section{
+    padding:90px 25px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:55px;
+}
+
+.section-title small{
+    font-family:Arial,sans-serif;
+
+    color:#a08367;
+
+    font-weight:bold;
+
+    letter-spacing:4px;
+}
+
+.section-title h2{
+    font-size:43px;
+
+    font-weight:normal;
+
+    color:#46372c;
+
+    margin-top:8px;
+}
+
+.section-title p{
+    color:#776d65;
+    margin-top:10px;
+}
+
+/* =========================
+   SOBRE
+========================= */
+
+.sobre{
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+
+    align-items:center;
+}
+
+.sobre h3{
+    font-size:32px;
+
+    color:#554234;
+
+    font-weight:normal;
+
+    margin-bottom:20px;
+}
+
+.sobre p{
+    font-size:17px;
+
+    color:#665d56;
+
+    margin-bottom:18px;
+}
+
+.frase{
+    background:white;
+
+    padding:45px;
+
+    border-left:4px solid #9a7a5d;
+
+    box-shadow:
+    0 10px 35px
+    rgba(0,0,0,.07);
+}
+
+.frase p{
+    font-size:25px;
+
+    font-style:italic;
+
+    color:#554437;
+}
+
+.frase small{
+    font-family:Arial,sans-serif;
+
+    color:#987a60;
+}
+
+/* =========================
+   ATENDIMENTO
+========================= */
+
+.atendimento{
+    background:#eee6dd;
+}
+
+.cards{
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:25px;
+}
+
+.card{
+    background:white;
+
+    padding:35px;
+
+    border:1px solid #e7ddd3;
+
+    transition:.25s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+
+    box-shadow:
+    0 15px 35px
+    rgba(0,0,0,.08);
+}
+
+.card-icon{
+    font-size:35px;
+
+    color:#8b6d52;
+
+    margin-bottom:18px;
+}
+
+.card h3{
+    font-size:24px;
+
+    color:#574335;
+
+    font-weight:normal;
+
+    margin-bottom:12px;
+}
+
+.card p{
+    font-family:Arial,sans-serif;
+
+    color:#706760;
+}
+
+/* =========================
+   ONLINE
+========================= */
+
+.online{
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:45px;
+
+    align-items:center;
+}
+
+.online h2{
+    font-size:43px;
+
+    font-weight:normal;
+
+    color:#46372c;
+}
+
+.online-text{
+    color:#6d635b;
+
+    font-size:17px;
+
+    margin-top:18px;
+}
+
+.online-box{
+    background:white;
+
+    padding:42px;
+
+    border:1px solid #e6ddd4;
+
+    box-shadow:
+    0 10px 30px
+    rgba(0,0,0,.06);
+}
+
+.online-box h3{
+    font-size:30px;
+
+    font-weight:normal;
+
+    color:#564235;
+
+    margin-bottom:15px;
+}
+
+.online-box p{
+    color:#6d635b;
+}
+
+.check{
+    margin-top:20px;
+
+    font-family:Arial,sans-serif;
+
+    color:#62584f;
+}
+
+.check div{
+    margin:12px 0;
+}
+
+/* =========================
+   CTA
+========================= */
+
+.cta{
+    background:#604936;
+
+    color:white;
+
+    text-align:center;
+}
+
+.cta h2{
+    font-size:43px;
+
+    font-weight:normal;
+
+    margin-bottom:15px;
+}
+
+.cta p{
+    max-width:650px;
+
+    margin:0 auto 28px;
+
+    color:#eee5dc;
+}
+
+.cta .btn{
+    background:white;
+
+    color:#604936;
+}
+
+/* =========================
+   CONTATO
+========================= */
+
+.contato{
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:30px;
+}
+
+.contato-box{
+    background:white;
+
+    padding:38px;
+
+    border:1px solid #e7ded5;
+}
+
+.contato-box h3{
+    font-size:28px;
+
+    font-weight:normal;
+
+    color:#564235;
+
+    margin-bottom:20px;
+}
+
+.info{
+    margin:20px 0;
+
+    font-family:Arial,sans-serif;
+}
+
+.info strong{
+    display:block;
+
+    color:#795d46;
+}
+
+.info span{
+    color:#6e655e;
+}
+
+input,
+textarea{
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:15px;
+
+    border:1px solid #ddd2c8;
+
+    background:#faf8f5;
+
+    font-family:Arial,sans-serif;
+
+    font-size:15px;
+
+    outline:none;
+}
+
+textarea{
+    min-height:130px;
+
+    resize:vertical;
+}
+
+input:focus,
+textarea:focus{
+    border-color:#95775b;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#29231f;
+
+    color:#cfc6be;
+
+    text-align:center;
+
+    padding:38px 20px;
+
+    font-family:Arial,sans-serif;
+}
+
+footer strong{
+    color:white;
+
+    letter-spacing:2px;
+}
+
+/* =========================
+   WHATSAPP FLUTUANTE
+========================= */
+
+.whatsapp{
+    position:fixed;
+
+    right:22px;
+    bottom:22px;
+
+    width:65px;
+    height:65px;
+
+    background:#25D366;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-decoration:none;
+
+    font-family:Arial,sans-serif;
+
+    font-size:28px;
+    font-weight:bold;
+
+    box-shadow:
+    0 6px 22px
+    rgba(0,0,0,.25);
+
+    z-index:2000;
+
+    transition:.2s;
+}
+
+.whatsapp:hover{
+    transform:scale(1.1);
+}
+
+/* =========================
+   CELULAR
+========================= */
+
+@media(max-width:800px){
+
+    nav{
+        display:none;
+    }
+
+    .sobre,
+    .online,
+    .contato{
+        grid-template-columns:1fr;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .hero{
+        min-height:620px;
+    }
+
+    .hero h1{
+        font-size:48px;
+    }
+
+    .section-title h2,
+    .online h2,
+    .cta h2{
+        font-size:34px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ==================================================
+     CABEÇALHO
+================================================== -->
+
+<header>
+
+<div class="navbar">
+
+<div class="logo">
+
+<div class="logo-icon">
+<span>Ψ</span>
+</div>
+
+<div class="logo-text">
+
+<h2>PSICANÁLISE</h2>
+
+<p>JEAN CARLOS COSTA RIBEIRO</p>
+
+</div>
+
+</div>
+
+<nav>
+
+<a href="#inicio">Início</a>
+
+<a href="#sobre">Sobre</a>
+
+<a href="#atendimento">Atendimento</a>
+
+<a href="#online">Online</a>
+
+<a href="#contato">Contato</a>
+
+</nav>
+
+</div>
+
+</header>
+
+
+<!-- ==================================================
+     HERO
+================================================== -->
+
+<section class="hero" id="inicio">
+
+<div class="hero-content">
+
+<div class="hero-label">
+
+ESPAÇO DE ESCUTA • PSICANÁLISE
+
+</div>
+
+<h1>
+
+Um espaço para
+<span>falar, refletir</span>
+e se escutar.
+
+</h1>
+
+<p class="hero-text">
+
+<strong class="hero-name">
+Jean Carlos Costa Ribeiro
+</strong>
+
+oferece atendimento em Psicanálise
+online, com um espaço reservado para
+escuta, reflexão e acolhimento.
+
+</p>
+
+<div class="buttons">
+
+<a
+href="https://wa.me/5543996718038"
+target="_blank"
+class="btn btn-primary">
+
+💬 Agendar pelo WhatsApp
+
+</a>
+
+<a
+href="#sobre"
+class="btn btn-outline">
+
+Conheça o espaço
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ==================================================
+     SOBRE
+================================================== -->
+
+<section id="sobre">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>SOBRE</small>
+
+<h2>
+Um espaço de escuta
+</h2>
+
+<p>
+Cada história merece ser ouvida.
+</p>
+
+</div>
+
+
+<div class="sobre">
+
+<div>
+
+<h3>
+A sua história importa.
+</h3>
+
+<p>
+
+A Psicanálise oferece um espaço de
+fala e escuta no qual pensamentos,
+sentimentos e experiências podem ser
+elaborados com tempo e cuidado.
+
+</p>
+
+<p>
+
+O atendimento respeita a singularidade
+de cada pessoa, proporcionando um
+ambiente reservado para reflexão
+sobre questões pessoais.
+
+</p>
+
+<p>
+
+<strong>
+Jean Carlos Costa Ribeiro
+</strong>
+
+</p>
+
+</div>
+
+
+<div class="frase">
+
+<p>
+
+“Encontrar espaço para falar pode
+ser também uma maneira de começar
+a escutar a si mesmo.”
+
+</p>
+
+<br>
+
+<small>
+PSICANÁLISE
+</small>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ==================================================
+     ATENDIMENTO
+================================================== -->
+
+<section
+class="atendimento"
+id="atendimento">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>ATENDIMENTO</small>
+
+<h2>
+Atendimento em Psicanálise
+</h2>
+
+<p>
+Um espaço individual e reservado.
+</p>
+
+</div>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<div class="card-icon">
+Ψ
+</div>
+
+<h3>
+Psicanálise
+</h3>
+
+<p>
+
+Espaço dedicado à fala,
+escuta e reflexão sobre
+questões pessoais.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="card-icon">
+◌
+</div>
+
+<h3>
+Atendimento Individual
+</h3>
+
+<p>
+
+Sessões individuais realizadas
+com privacidade e respeito à
+singularidade de cada pessoa.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="card-icon">
+⌁
+</div>
+
+<h3>
+Atendimento Online
+</h3>
+
+<p>
+
+Atendimento online mediante
+agendamento, permitindo realizar
+as sessões à distância.
+
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ==================================================
+     ATENDIMENTO ONLINE
+================================================== -->
+
+<section id="online">
+
+<div class="container">
+
+<div class="online">
+
+
+<div>
+
+<div class="section-title"
+style="text-align:left;margin-bottom:15px;">
+
+<small>
+ATENDIMENTO ONLINE
+</small>
+
+<h2>
+Psicanálise onde você estiver.
+</h2>
+
+</div>
+
+<p class="online-text">
+
+O atendimento online possibilita realizar
+as sessões de forma prática e reservada,
+sem necessidade de deslocamento.
+
+</p>
+
+<div class="check">
+
+<div>
+✓ Horário previamente agendado
+</div>
+
+<div>
+✓ Atendimento individual
+</div>
+
+<div>
+✓ Atendimento à distância
+</div>
+
+<div>
+✓ Primeiro contato pelo WhatsApp
+</div>
+
+</div>
+
+</div>
+
+
+<div class="online-box">
+
+<h3>
+Agende seu atendimento
+</h3>
+
+<p>
+
+Entre em contato pelo WhatsApp para
+consultar horários e obter informações
+sobre o atendimento.
+
+</p>
+
+<br>
+
+<a
+href="https://wa.me/5543996718038"
+target="_blank"
+class="btn btn-primary">
+
+💬 Falar no WhatsApp
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ==================================================
+     CTA
+================================================== -->
+
+<section class="cta">
+
+<div class="container">
+
+<h2>
+Dê espaço à sua história.
+</h2>
+
+<p>
+
+Entre em contato para conhecer o
+atendimento e verificar horários disponíveis.
+
+</p>
+
+<a
+href="https://wa.me/5543996718038"
+target="_blank"
+class="btn">
+
+💬 Agendar pelo WhatsApp
+
+</a>
+
+</div>
+
+</section>
+
+
+<!-- ==================================================
+     CONTATO
+================================================== -->
+
+<section id="contato">
+
+<div class="container">
+
+<div class="section-title">
+
+<small>CONTATO</small>
+
+<h2>
+Entre em contato
+</h2>
+
+<p>
+Fale diretamente pelo WhatsApp.
+</p>
+
+</div>
+
+
+<div class="contato">
+
+
+<div class="contato-box">
+
+<h3>
+Jean Carlos Costa Ribeiro
+</h3>
+
+<div class="info">
+
+<strong>
+Atendimento
+</strong>
+
+<span>
+Psicanálise
+</span>
+
+</div>
+
+
+<div class="info">
+
+<strong>
+WhatsApp
+</strong>
+
+<span>
+(43) 99671-8038
+</span>
+
+</div>
+
+
+<div class="info">
+
+<strong>
+Modalidade
+</strong>
+
+<span>
+Atendimento Online
+</span>
+
+</div>
+
+
+<div class="info">
+
+<strong>
+Agendamento
+</strong>
+
+<span>
+Horário mediante contato
+</span>
+
+</div>
+
+
+<br>
+
+<a
+href="https://wa.me/5543996718038"
+target="_blank"
+class="btn btn-primary">
+
+💬 Conversar no WhatsApp
+
+</a>
+
+</div>
+
+
+<div class="contato-box">
+
+<h3>
+Envie uma mensagem
+</h3>
+
+<form
+onsubmit="enviarWhatsApp(event)"
+>
+
+<input
+type="text"
+id="nome"
+placeholder="Seu nome"
+required
+>
+
+<input
+type="tel"
+id="telefone"
+placeholder="Seu telefone"
+required
+>
+
+<textarea
+id="mensagem"
+placeholder="Digite sua mensagem"
+required
+></textarea>
+
+<button
+type="submit"
+class="btn btn-primary"
+style="border:0;cursor:pointer;"
+>
+
+Enviar pelo WhatsApp
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ==================================================
+     RODAPÉ
+================================================== -->
+
+<footer>
+
+<p>
+
+<strong>
+JEAN CARLOS COSTA RIBEIRO
+</strong>
+
+</p>
+
+<p>
+PSICANÁLISE • ATENDIMENTO ONLINE
+</p>
+
+<br>
+
+<p>
+WhatsApp: (43) 99671-8038
+</p>
+
+<br>
+
+<p>
+© 2026 Todos os direitos reservados.
+</p>
+
+</footer>
+
+
+<!-- ==================================================
+     BOTÃO WHATSAPP FLUTUANTE
+================================================== -->
+
+<a
+href="https://wa.me/5543996718038"
+target="_blank"
+class="whatsapp"
+title="Falar com Jean Carlos Costa Ribeiro pelo WhatsApp">
+
+☎
+
+</a>
+
+
+<!-- ==================================================
+     JAVASCRIPT
+================================================== -->
+
+<script>
+
+function enviarWhatsApp(event){
+
+    event.preventDefault();
+
+    const nome =
+    document.getElementById("nome").value;
+
+    const telefone =
+    document.getElementById("telefone").value;
+
+    const mensagem =
+    document.getElementById("mensagem").value;
+
+    const numero =
+    "5543996718038";
+
+    const texto =
+    "Olá Jean Carlos Costa Ribeiro!%0A%0A"
+    +
+    "Gostaria de informações sobre o atendimento em Psicanálise.%0A%0A"
+    +
+    "Nome: "
+    +
+    encodeURIComponent(nome)
+    +
+    "%0A"
+    +
+    "Telefone: "
+    +
+    encodeURIComponent(telefone)
+    +
+    "%0A"
+    +
+    "Mensagem: "
+    +
+    encodeURIComponent(mensagem);
+
+    window.open(
+        "https://wa.me/"
+        +
+        numero
+        +
+        "?text="
+        +
+        texto,
+        "_blank"
+    );
+
+}
+
+</script>
+
+</body>
+</html>
+```
